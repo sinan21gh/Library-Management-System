@@ -1,0 +1,20 @@
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.math.BigInteger;
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.SQLException;
+
+@AllArgsConstructor
+@Builder
+@NoArgsConstructor
+@Data
+public class Member{
+    String name;
+    String phone_Number;
+    String email;
+
+}
